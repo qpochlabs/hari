@@ -66,7 +66,15 @@
           <tr>
             <td style="padding:20px;width:100%;vertical-align:middle">
               <heading>Research</heading>
-              <p>I'm interested in behaviour planning and interaction-aware decision-making, simulation and closed-loop evaluation, reinforcement learning, and the reliability of learned uncertainty and evaluation methodology.</p>
+              <p>I work on behaviour planning and interaction-aware decision-making for autonomous driving, on simulation and closed-loop evaluation, and on when the numbers learned systems report (uncertainty, risk, safety) can be trusted. <a href="#ad">Autonomous driving</a> &nbsp;/&nbsp; <a href="#trust">Trustworthy evaluation</a> &nbsp;/&nbsp; <a href="#other">Other research</a> &nbsp;&middot;&nbsp; full list on <a href="https://scholar.google.com/citations?user=mXTiylkAAAAJ">Google Scholar</a>.</p>
+            </td>
+          </tr>
+        </tbody></table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr>
+            <td id="ad" style="padding:20px 20px 0 20px;width:100%;vertical-align:middle">
+              <heading>Autonomous driving</heading>
+              <p>Behaviour planning for heterogeneous Indian traffic, tested in a simulator I built for narrow, unmarked, mixed-traffic streets.</p>
             </td>
           </tr>
         </tbody></table>
@@ -74,13 +82,43 @@
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/drivesim_overtake.jpg" width="160" style="border-radius:4px" alt=""></td>
             <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://qpoch.com/blog/the-overtake/"><papertitle>Behaviour planning for Indian roads</papertitle></a>
+              <a href="https://qpoch.com/blog/the-overtake/"><papertitle>The overtake: planning for the car you can't see</papertitle></a>
               <br><strong>Hari Prasad</strong>
-              <br><em>Ongoing project and blog series, 2026</em>
-              <br><a href="https://qpoch.com/blog/reading-the-other-driver/">narrow road</a> &nbsp;/&nbsp; <a href="https://qpoch.com/blog/crowded-crossroads/">crossroads</a> &nbsp;/&nbsp; <a href="https://qpoch.com/blog/the-overtake/">overtake</a>
-              <p>A behaviour planner that reasons about the people around it, tested in a simulator I built for narrow, unmarked, mixed-traffic streets. It infers the oncoming driver's intent and personality (0 contacts in 400 simulated drivers against 10 for a motion-only planner), plans for cars hidden behind a lorry when overtaking, and reports where it fails as well as where it works.</p>
+              <br><em>Blog post, 2026</em>
+              <br><a href="https://qpoch.com/blog/the-overtake/">blog</a>
+              <p>Overtaking a slow lorry on an undivided road: it assumes a car is hiding in the blind spot, reads whether the lorry driver will race it, and compares finishing with backing out ten times a second. Over 60 runs it forced oncoming drivers to brake hard in 6, against 45 for a naive planner.</p>
             </td>
           </tr>
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/drivesim_narrow.jpg" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://qpoch.com/blog/reading-the-other-driver/"><papertitle>Reading the driver, not the car</papertitle></a>
+              <br><strong>Hari Prasad</strong>
+              <br><em>Blog post, 2026</em>
+              <br><a href="https://qpoch.com/blog/reading-the-other-driver/">blog</a>
+              <p>An intent-aware behaviour planner for narrow, unmarked streets that infers the oncoming driver's intent and personality: 0 contacts in 400 simulated drivers against 10 for a motion-only planner, and why my first model of people read bold drivers as cautious.</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/drivesim_crossroads.jpg" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://qpoch.com/blog/crowded-crossroads/"><papertitle>A crowded Indian crossroads, zero-shot</papertitle></a>
+              <br><strong>Hari Prasad</strong>
+              <br><em>Blog post, 2026</em>
+              <br><a href="https://qpoch.com/blog/crowded-crossroads/">blog</a>
+              <p>The same planner, unchanged, in an unsignalised junction full of people. An honest tie with a motion-only planner when a car refuses to yield, and a look inside the planner at a right prediction made for the wrong reason.</p>
+            </td>
+          </tr>
+        </tbody></table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr>
+            <td id="trust" style="padding:20px 20px 0 20px;width:100%;vertical-align:middle">
+              <heading>Trustworthy evaluation</heading>
+              <p>When can the uncertainty, risk and safety numbers that learned systems report be trusted?</p>
+            </td>
+          </tr>
+        </tbody></table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/distrl_audit.png" width="160" style="border-radius:4px" alt=""></td>
             <td style="padding:20px;width:75%;vertical-align:middle">
@@ -92,23 +130,13 @@
             </td>
           </tr>
           <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle"></td>
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/quant_safety.png" width="160" style="border-radius:4px" alt=""></td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2606.29581"><papertitle>The Joint Effect of Quantization and Sampling Temperature on LLM Safety Alignment: A Factorial Analysis</papertitle></a>
               <br><strong>Hari Prasad</strong>, R. I. Pal
               <br><em>arXiv 2606.29581, 2026</em>
               <br><a href="https://arxiv.org/abs/2606.29581">arXiv</a>
               <p>A factorial study of two everyday deployment choices across 5 instruction-tuned models, 3 precisions and 6 temperatures (90 configurations, about 180k responses), measuring attack success, safety stability, decision flips and over-refusal.</p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle"></td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2607.07753"><papertitle>A Transdiagnostic Space of Disorder-Like Phenotypes in Reinforcement Learning Agents</papertitle></a>
-              <br><strong>Hari Prasad</strong>
-              <br><em>arXiv 2607.07753, 2026</em>
-              <br><a href="https://arxiv.org/abs/2607.07753">arXiv</a>
-              <p>Seven disorders expressed as dose-controllable manipulations of cognitive appraisal signals in an appraisal-guided PPO agent, each with a preregistered assay. Across more than a thousand runs every disorder shows a graded dose-response that no control reproduces.</p>
             </td>
           </tr>
           <tr>
@@ -124,51 +152,61 @@
         </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Publications</heading>
-              <p>Full list on <a href="https://scholar.google.com/citations?user=mXTiylkAAAAJ">Google Scholar</a>.</p>
+            <td id="other" style="padding:20px 20px 0 20px;width:100%;vertical-align:middle">
+              <heading>Other research</heading>
+              <p>Reinforcement learning models of behaviour, and medical imaging from my karyotyping work.</p>
             </td>
           </tr>
         </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
-            <td style="padding:8px 20px;width:25%;vertical-align:middle"></td>
-            <td style="padding:8px 20px;width:75%;vertical-align:middle">
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/transdiagnostic.png" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2607.07753"><papertitle>A Transdiagnostic Space of Disorder-Like Phenotypes in Reinforcement Learning Agents</papertitle></a>
+              <br><strong>Hari Prasad</strong>
+              <br><em>arXiv 2607.07753, 2026</em>
+              <br><a href="https://arxiv.org/abs/2607.07753">arXiv</a>
+              <p>Seven disorders expressed as dose-controllable manipulations of cognitive appraisal signals in an appraisal-guided PPO agent, each with a preregistered assay. Across more than a thousand runs every disorder shows a graded dose-response that no control reproduces.</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/appo_envs.png" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2407.20383"><papertitle>Appraisal-Guided Proximal Policy Optimization: Modeling Psychological Disorders in Dynamic Grid World</papertitle></a>
               <br><strong>Hari Prasad</strong>, C. Jacob
               <br><em>arXiv 2407.20383, 2024</em>
               <br><a href="https://arxiv.org/abs/2407.20383">arXiv</a>
-              
+              <p>PPO agents whose rewards are shaped by cognitive appraisal signals, used to model disorder-like behaviour in grid worlds.</p>
             </td>
           </tr>
           <tr>
-            <td style="padding:8px 20px;width:25%;vertical-align:middle"></td>
-            <td style="padding:8px 20px;width:75%;vertical-align:middle">
-              <papertitle>ChromSeg-P3GAN: A Benchmark Dataset and Pix2Pix Patch Generative Adversarial Network for Chromosome Segmentation</papertitle>
-              <br>R. R. Sathyan, H. Sreedharan, <strong>Hari Prasad</strong>, G. C. Menon
-              <br><em>International Journal of Imaging Systems and Technology 35(4), e70133, 2025</em>
-              
-              
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:8px 20px;width:25%;vertical-align:middle"></td>
-            <td style="padding:8px 20px;width:75%;vertical-align:middle">
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/qlearning_grid.png" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>A Comparative Study of Q-Learning and DQN on Large Grid World Environments</papertitle>
               <br>J. Prithvi, <strong>Hari Prasad</strong>, I. A. T. P.
               <br><em>International Conference on Modeling, Simulation &amp; Intelligent Computing, 2023</em>
               
-              
+              <p>Tabular Q-learning against deep Q-networks as grid worlds grow.</p>
             </td>
           </tr>
           <tr>
-            <td style="padding:8px 20px;width:25%;vertical-align:middle"></td>
-            <td style="padding:8px 20px;width:75%;vertical-align:middle">
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/chromseg.jpg" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <papertitle>ChromSeg-P3GAN: A Benchmark Dataset and Pix2Pix Patch Generative Adversarial Network for Chromosome Segmentation</papertitle>
+              <br>R. R. Sathyan, H. Sreedharan, <strong>Hari Prasad</strong>, G. C. Menon
+              <br><em>International Journal of Imaging Systems and Technology 35(4), e70133, 2025</em>
+              
+              <p>A benchmark dataset and a patch-based Pix2Pix GAN for segmenting overlapping and touching chromosomes.</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/chrom_dataset.jpg" width="160" style="border-radius:4px" alt=""></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://data.mendeley.com/datasets/h5b3zbtw8v/2"><papertitle>Overlapping and Touching G-Banded Chromosome Dataset</papertitle></a>
               <br>R. R. S., G. C., H. S., <strong>Hari Prasad</strong>
               <br><em>Mendeley Data, 2023</em>
               <br><a href="https://data.mendeley.com/datasets/h5b3zbtw8v/2">data</a>
-              
+              <p>Metaphase images with overlapping and touching G-banded chromosomes, released for segmentation research.</p>
             </td>
           </tr>
           <tr>
